@@ -1,2 +1,3 @@
 # coment
-print("hola mundo")
+nombre = "Pepe"
+print(nombre)
